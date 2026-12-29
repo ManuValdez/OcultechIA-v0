@@ -26,7 +26,7 @@ export function SiteHeader() {
           ))}
           <a
             href="#inscrever"
-            className="ml-2 border border-primary px-3 py-2 text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+            className="ml-2 border border-primary px-3 py-2 text-primary transition-[color,background-color,box-shadow] hover:bg-primary hover:text-primary-foreground hover:glow"
           >
             Inscrever-se
           </a>

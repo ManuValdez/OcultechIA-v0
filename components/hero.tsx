@@ -12,7 +12,7 @@ export function Hero() {
         >
           <span className="relative flex size-2" aria-hidden="true">
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-60" />
-            <span className="relative inline-flex size-2 rounded-full bg-primary" />
+            <span className="relative inline-flex size-2 rounded-full bg-primary glow" />
           </span>
           Sistema ativo // Indexação de anomalias
         </p>
@@ -41,7 +41,7 @@ export function Hero() {
             href={links.youtube}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 bg-primary px-5 py-3 font-mono text-sm font-semibold uppercase tracking-wider text-primary-foreground transition-opacity hover:opacity-90"
+            className="group inline-flex items-center gap-2 bg-primary px-5 py-3 font-mono text-sm font-semibold uppercase tracking-wider text-primary-foreground glow transition-opacity hover:opacity-90"
           >
             <Play className="size-4 fill-current" aria-hidden="true" />
             Assistir no YouTube

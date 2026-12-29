@@ -33,25 +33,26 @@
 
 :root {
   color-scheme: dark;
-  /* Evidence-room slate, phosphor amber, redaction red */
+  /* Evidence-room slate, phosphor cyan, redaction red */
   --background: #0c1014;
   --foreground: #d8dde1;
   --card: #12181d;
   --card-foreground: #d8dde1;
   --popover: #12181d;
   --popover-foreground: #d8dde1;
-  --primary: #f0a73a;
+  --primary: #22d3ee;
   --primary-foreground: #0c1014;
   --secondary: #1a2228;
   --secondary-foreground: #d8dde1;
   --muted: #1a2228;
   --muted-foreground: #85929c;
-  --accent: #f0a73a;
+  --accent: #06b6d4;
   --accent-foreground: #0c1014;
   --destructive: #e0533f;
   --border: #263038;
   --input: #263038;
-  --ring: #f0a73a;
+  --ring: #06b6d4;
+  --glow: color-mix(in oklab, #22d3ee 45%, transparent);
   --radius: 0.25rem;
 }
 
@@ -86,6 +87,14 @@
     linear-gradient(color-mix(in oklab, var(--border) 60%, transparent) 1px, transparent 1px),
     linear-gradient(90deg, color-mix(in oklab, var(--border) 60%, transparent) 1px, transparent 1px);
   background-size: 48px 48px;
+}
+
+@utility glow {
+  box-shadow: 0 0 18px -2px var(--glow);
+}
+
+@utility text-glow {
+  text-shadow: 0 0 14px var(--glow);
 }
 
 @keyframes blink {

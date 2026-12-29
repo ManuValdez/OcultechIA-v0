@@ -29,6 +29,13 @@ export function Hero() {
         </h1>
 
         <p
+          className="animate-reveal -mt-4 font-mono text-sm tracking-wide text-muted-foreground"
+          style={{ animationDelay: '180ms' }}
+        >
+          Now on GitHub <span aria-hidden="true">—</span> <span className="text-primary">@ocultechia</span>.
+        </p>
+
+        <p
           className="animate-reveal max-w-2xl text-lg leading-relaxed text-muted-foreground text-pretty"
           style={{ animationDelay: '240ms' }}
         >

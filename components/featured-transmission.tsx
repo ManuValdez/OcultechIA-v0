@@ -48,7 +48,7 @@ export function FeaturedTransmission() {
                   <span className="mr-2 inline-block size-2 animate-blink rounded-full bg-destructive align-middle" />
                   REC // Playback
                 </span>
-                <span className="relative flex size-20 items-center justify-center border border-primary bg-background/80 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                <span className="relative flex size-20 items-center justify-center border border-primary bg-background/80 text-primary glow transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                   <Play className="size-7 fill-current" aria-hidden="true" />
                 </span>
               </button>

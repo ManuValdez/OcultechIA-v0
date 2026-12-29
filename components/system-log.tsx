@@ -55,7 +55,7 @@ export function SystemLog() {
               {systemLog.manifesto}
             </p>
             <p className="text-sm text-muted-foreground">
-              $ <span aria-hidden="true" className="inline-block h-4 w-2 translate-y-0.5 animate-blink bg-primary" />
+              $ <span aria-hidden="true" className="inline-block h-4 w-2 translate-y-0.5 animate-blink bg-primary glow" />
             </p>
           </div>
         </div>
